@@ -1,0 +1,7 @@
+{
+  "uuid": "cameras-view@rauye",
+  "name": "Cameras View",
+  "description": "Miniaturas das câmeras da casa no painel superior; um clique abre a transmissão ao vivo, sem áudio por padrão.",
+  "shell-version": ["46"],
+  "version": 1
+}
