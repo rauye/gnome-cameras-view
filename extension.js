@@ -52,7 +52,11 @@ export default class CamerasViewExtension extends Extension {
         this._button.add_child(new St.Icon({
             icon_name: 'camera-video-symbolic',
             style_class: 'system-status-icon',
+            style: 'padding: 0 6px; margin: 0;',
         }));
+        // Espaçamento lateral reduzido (~6px de cada lado), igual ao downloads-stack;
+        // o tema Zorin soma ~23px (hpadding do botão + borda + padding/margin do ícone).
+        this._button.set_style('-natural-hpadding: 0px; -minimum-hpadding: 0px; border-left-width: 0; border-right-width: 0;');
         this._menuSection = new PopupMenu.PopupBaseMenuItem({reactive: false, can_focus: false});
         this._button.menu.addMenuItem(this._menuSection);
         this._button.menu.connect('open-state-changed', (_m, open) => {
